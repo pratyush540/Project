@@ -120,3 +120,30 @@ The dashboard enables data-driven decision-making at both operational and strate
 ---
 
 ## 📂 Repository Contents
+
+
+
+
+---
+
+## 🎯 Project Outcome
+
+This dashboard provides a comprehensive 360° view of sales performance and profitability.
+
+It enables stakeholders to:
+
+- Identify high-performing markets
+- Detect underperforming regions
+- Optimize profit margins
+- Make informed strategic decisions
+
+---
+
+## 👤 Author
+
+Pratyush Anand  
+Data Analyst | Power BI | SQL | Python  
+
+---
+
+⭐ If you find this project insightful, feel free to connect or provide feedback.
